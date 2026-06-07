@@ -1,0 +1,4 @@
+secrets.yml
+node_modules
+.env
+.vscode
